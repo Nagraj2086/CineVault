@@ -1,16 +1,16 @@
-# React + Vite
+🎬 CineVault – Movie Discovery Web Application
+A responsive movie discovery web application, built using React.js and Tailwind CSS. The application integrates the TMDB (The Movie Database) API to fetch and display movie information dynamically.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+🚀 Project Overview
+The Project allows users to explore movies through a modern and responsive interface. It retrieves movie data from the TMDB API and displays information such as movie posters, ratings, titles.
+✨ Features
 
-Currently, two official plugins are available:
+- 🎥 Browse popular and trending movies
+- 🔍 Search movies and save your personal watchlist locally
+- 🔒 Keep your watchlist private using browser storage (`localStorage`)
+- ⭐ View movie ratings, posters, and details
+- 📱 Clean, responsive design for mobile and desktop
+- ⚡ Built with React.js and styled with Tailwind CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+<img width="937" height="440" alt="image" src="https://github.com/user-attachments/assets/2b1f020d-4f03-4aba-81b8-9c8276fc30b6" />
