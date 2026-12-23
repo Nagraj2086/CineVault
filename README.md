@@ -26,3 +26,20 @@ The Project allows users to explore movies through a modern and responsive inter
 <img width="1920" height="967" alt="Screenshot (474)" src="https://github.com/user-attachments/assets/4456fbe4-c611-45c0-a8eb-d1818f3543b8" />
 <img width="1920" height="965" alt="Screenshot (475)" src="https://github.com/user-attachments/assets/d2120a94-2f29-424e-9629-8e3ba63358a4" />
 
+🎯 Learnings
+- Through this project, I gained practical experience in:
+- Building reusable React components.
+- Managing and displaying dynamic data.
+- Integrating third-party REST APIs.
+- Styling responsive applications using Tailwind CSS.
+- Understanding frontend application structure.
+- Working with Git and GitHub.
+
+
+🔮 Future Improvements
+- Improve movie details and recommendations.
+
+ 🔗 Links
+ * GitHub: https://github.com/Nagraj2086
+ * LinkedIn: https://www.linkedin.com/in/nagaraju/
+
